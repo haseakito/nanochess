@@ -1,0 +1,39 @@
+# Python Cache
+__pycache__/
+.ruff_cache
+*.py[cod]
+
+# C extensions
+*.so
+
+# Environments
+venv/
+env/
+.venv/
+.env
+.env.local
+config.json
+
+# Logs
+logs/
+*.log
+*.out
+
+# Frameworks
+*.sqlite3
+db.sqlite3
+migrations/
+instance/
+
+# Build & Deployment
+dist/
+build/
+*.egg-info/
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

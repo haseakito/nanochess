@@ -1,0 +1,35 @@
+[project]
+name = "nanochess"
+version = "1.0.0"
+description = "Chess PNG to GIF Generator with annotations (eval bar, clocks, players etc.)"
+keywords = ["chess", "pgn", "uci", "analysis", "stockfish", "gif", "annotation", "game"]
+authors = [
+    { name = "Akito Hasegawa", email = "haseakito@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chess>=1.11.2",
+    "pillow>=12.2.0",
+]
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.15.13",
+    "ty>=0.0.51",
+]
+
+[tool.ruff]
+exclude = [
+  ".git",
+  ".pytest_cache",
+  ".ruff_cache",
+  ".pyenv",
+  ".pytype",
+  ".venv",
+  ".vscode",
+  "venv",
+  "build",
+  "dist",
+  "docs",
+]
